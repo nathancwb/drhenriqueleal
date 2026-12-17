@@ -208,7 +208,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         <div style="display: flex; gap: 16px; flex-wrap: wrap;">
                             <a href="https://wa.me/5541988577430?text=Ol%C3%A1%2C+gostaria+de+agendar+uma+avalia%C3%A7%C3%A3o+para+o+procedimento+de+${encodeURIComponent(data.title)}."
                                 class="btn-editorial primary" target="_blank" rel="noopener">
-                                <span>Agendar Avaliação</span>
+                                <span>Agendar avaliação</span>
                                 <span class="btn-editorial-arrow">↗</span>
                             </a>
                             <a href="procedimentos.html" class="btn-editorial outline">

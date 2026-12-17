@@ -853,6 +853,9 @@ document.addEventListener('DOMContentLoaded', () => {
             baImgAntes.style.opacity = '0.3';
             baImgDepois.style.opacity = '0.3';
 
+            const baCaption = document.getElementById('baCaption');
+            if (baCaption) baCaption.textContent = targetTab.getAttribute('data-title') || '';
+
             setTimeout(() => {
                 baImgAntes.src = antesSrc;
                 baImgDepois.src = depoisSrc;
